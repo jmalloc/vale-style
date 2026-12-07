@@ -19,9 +19,8 @@
  23:5   error  Use the contraction 'weren't' instead of 'were not'.                Ghalactic.Contractions           
  27:1   error  Use the contraction 'they're' instead of 'They are'.                Ghalactic.Contractions           
  27:41  error  Use the contraction 'that's' instead of 'that is'.                  Ghalactic.Contractions           
- 27:46  error  Prefer active voice over passive voice in 'is the expected'.        Ghalactic.Passive                
  31:4   error  Use the contraction 'won't' instead of 'will not'.                  Ghalactic.Contractions           
  35:1   error  Use the contraction 'you're' instead of 'You are'.                  Ghalactic.Contractions           
  35:20  error  Use the contraction 'you're' instead of 'you are'.                  Ghalactic.Contractions           
 
-✖ 23 errors, 0 warnings and 0 suggestions in 1 file.
+✖ 22 errors, 0 warnings and 0 suggestions in 1 file.
