@@ -19,6 +19,8 @@ This project documents all notable changes in this file. The format is based on
   "2024-12-25"
 - Stopped `Ghalactic.Passive` from matching when an article directly follows the
   form of "be", such as "is the expected result"
+- Stopped `Ghalactic.Contractions` from replacing "must not" with "mustn't", so
+  that requirements can use "must not", as RFC 2119 does
 
 ## [v0.2.0] - 2026-12-05
 
