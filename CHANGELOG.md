@@ -17,6 +17,8 @@ This project documents all notable changes in this file. The format is based on
 
 - Stopped `Ghalactic.DateFormat` from matching inside ISO dates, such as
   "2024-12-25"
+- Stopped `Ghalactic.Passive` from matching when an article directly follows the
+  form of "be", such as "is the expected result"
 
 ## [v0.2.0] - 2026-12-05
 
