@@ -21,6 +21,8 @@ This project documents all notable changes in this file. The format is based on
   which is uncommon in US English
 - Stopped `Ghalactic.Passive` from matching when an article directly follows the
   form of "be", such as "is the expected result"
+- Stopped `GhalacticDeslop.DecorativeEmoji` from matching typographic symbols
+  that aren't emoji, such as "✓" and "★"
 
 ## [v0.2.0] - 2026-12-05
 
