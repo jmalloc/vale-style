@@ -6,6 +6,13 @@ This project documents all notable changes in this file. The format is based on
 [keep a changelog]: https://keepachangelog.com/
 [semantic versioning]: https://semver.org/
 
+## Unreleased
+
+### Fixed
+
+- Stopped `Ghalactic.HeadingGerund` from matching headings that start with
+  "Routing", which is a noun in technical writing, like "Messaging"
+
 ## [v0.3.0] - 2026-12-08
 
 [v0.3.0]: https://github.com/ghalactic/vale-style/releases/v0.3.0
